@@ -1,0 +1,10 @@
+{
+  "name": "event-management-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Smart_Event_Management run dev",
+    "build": "npm --prefix Smart_Event_Management run build",
+    "lint": "npm --prefix Smart_Event_Management run lint",
+    "preview": "npm --prefix Smart_Event_Management run preview"
+  }
+}
